@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --fs-xs: clamp(12px, 2.5vw, 14px);
+    --fs-sm: clamp(14px, 3vw, 16px);
+    --fs-md: clamp(16px, 3.5vw, 18px);
+    --fs-lg: clamp(20px, 4vw, 20px);
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: var(--fs-sm);
+}
+
+.card {
+    background: #fff;
+    width: min(95%, 380px);
+    padding: clamp(16px, 4vw, 25px);
+    border-radius: 16px;
+    box-shadow: 0 15px 35px 
+    rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: var(--fs-lg);
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 10px;
+    font-size: var(--fs-sm);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 7px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: max(16px, var(--fs-sm));
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    flex: 1;
+    padding: clamp(12px, 3vw, 8px);
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    font-size: var(--fs-md);
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 10px 25px
+    rgba(0, 0, 0, 0.25);
+}
+
+.reset-btn {
+    background: linear-gradient(135deg, #e53e3e, #c53030);
+}
+
+.reset-btn:hover{
+    box-shadow: 0 10px 25px
+    rgba(0, 0, 0, 0.25);
+}
+
+.result {
+    margin-top: 15px;
+    font-size: var(--fs-md);
+    line-height: 1.7;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: var(--fs-sm);
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 6px;
+    text-align: center;
+}
+
+table th {
+    background: #f3f4f6;
+}
+
+.highlight {
+    color: #5a67d8;
+    font-weight: 600;
+}
